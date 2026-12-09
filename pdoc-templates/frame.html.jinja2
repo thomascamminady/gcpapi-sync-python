@@ -1,0 +1,7 @@
+{#- Every page pdoc renders extends this frame: it adds GoatCounter (the same
+    site as camminady.dev) to <head>. Used by the docs workflow through
+    --template-directory pdoc-templates. -#}
+{% extends "default/frame.html.jinja2" %}
+{% block head %}
+    <script data-goatcounter="https://drtc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endblock %}
